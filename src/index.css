@@ -1,0 +1,12 @@
+.h1-style {
+  background-color: chartreuse;
+}
+
+.parent {
+  border: 4px solid lightcoral;
+  background-color: blueviolet;
+  width: 40%;
+  text-align: center;
+  padding: 10px;
+  margin: auto;
+}
